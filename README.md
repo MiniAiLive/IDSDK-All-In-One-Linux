@@ -1,7 +1,3 @@
-# ID Document Recognition + Liveness: Setup on Linux Server
-
-This guide starts from a freshly installed Windows and ends with a working, licensed server. You run the original files. No code changes are needed.
-
 # MiniAiLive IDSDK-All-In-One for Linux.
 
 - [ ] Download the [Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1LQuOp9N6V25yagutg54XpeniGffSgEu3/view?usp=sharing).
