@@ -164,6 +164,7 @@ Example answer:
 ```json
 {"status": "ok", "code": 0, "message": "OK", "data": {"machine_code": "MAIMC.eyJyZXYi..."}}
 ```
+<img width="815" height="489" alt="002" src="https://github.com/user-attachments/assets/39f96b98-2a4a-4c45-8a0d-ac9788adf165" />
 
 Copy the whole code, starting with `MAIMC.`, without the quotes. It is one long line.
 
@@ -171,7 +172,7 @@ Send it to MiniAiLive:
 
 - Email: info@miniai.live
 - WhatsApp: +1 916 270 2374
-- Telegram: @MiniAiLive
+- Telegram: @assam38
 
 Also tell them which license level you need:
 
@@ -194,6 +195,7 @@ curl -X POST http://127.0.0.1:8082/api/activate --data-binary "MAI1.your_key_her
 ```
 
 A successful answer contains `"activated": true`. The key is saved in `license.txt`, so you activate only once.
+<img width="852" height="488" alt="003" src="https://github.com/user-attachments/assets/077b27c6-88b8-437d-9abb-f0404055df20" />
 
 Check the license:
 
